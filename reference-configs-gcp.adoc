@@ -18,6 +18,7 @@ Google Cloud admite varias configuraciones de Cloud Volumes ONTAP.
 
 
 
+[[supported-configurations-by-license]]
 == Configuraciones admitidas por licencia
 
 Cloud Volumes ONTAP está disponible en Google Cloud como un sistema de nodo único y como par de nodos de alta disponibilidad (HA) para tolerancia a fallos y operaciones no disruptivas.
@@ -173,6 +174,7 @@ NOTE: _Flash Cache_, el modo de escritura alta y un valor MTU de 8,896 dependen 
 ====
 
 
+[[supported-disk-sizes]]
 == Tamaños de disco admitidos
 
 En Google Cloud, un agregado puede contener hasta 6 discos con el mismo tipo y tamaño. Se admiten los siguientes tamaños de disco:
@@ -189,6 +191,7 @@ En Google Cloud, un agregado puede contener hasta 6 discos con el mismo tipo y t
 
 
 
+[[supported-regions]]
 == Regiones admitidas
 
 Para obtener soporte de región de Google Cloud, consulte https://bluexp.netapp.com/cloud-volumes-global-regions["Regiones globales de Cloud Volumes"^].

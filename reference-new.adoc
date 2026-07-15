@@ -20,6 +20,7 @@ También se introducen características y mejoras adicionales en las últimas ve
 
 
 
+[[9-14-1-p14-16-october-2025]]
 == 9.14.1 P14 (16 de octubre de 2025)
 
 El parche 9.14.1 P14 ahora está disponible para Cloud Volumes ONTAP para todos los proveedores de nube. La consola le pedirá que actualice sus sistemas existentes a esta versión de parche.
@@ -28,6 +29,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p13-04-july-2025]]
 == 9.14.1 P13 (4 de julio de 2025)
 
 El parche 9.14.1 P13 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -36,6 +38,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p12-17-april-2025]]
 == 9.14.1 P12 (17 de abril de 2025)
 
 El parche 9.14.1 P12 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -44,6 +47,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p11-10-march-2025]]
 == 9.14.1 P11 (10 de marzo de 2025)
 
 El parche 9.14.1 P11 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -52,6 +56,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p10-20-january-2025]]
 == 9.14.1 P10 (20 de enero de 2025)
 
 El parche 9.14.1 P10 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -60,6 +65,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p9-25-november-2024]]
 == 9.14.1 P9 (25 de noviembre de 2024)
 
 El parche 9.14.1 P9 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -68,6 +74,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p8-29-october-2024]]
 == 9.14.1 P8 (29 de octubre de 2024)
 
 El parche 9.14.1 P8 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -76,6 +83,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p7-29-august-2024]]
 == 9.14.1 P7 (29 de agosto de 2024)
 
 El parche 9.14.1 P7 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -84,6 +92,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p6-18-july-2024]]
 == 9.14.1 P6 (18 de julio de 2024)
 
 El parche 9.14.1 P6 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -92,6 +101,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p5-03-july-2024]]
 == 9.14.1 P5 (3 de julio de 2024)
 
 El parche 9.14.1 P5 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -100,6 +110,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p4-03-july-2024]]
 == 9.14.1 P4 (3 de julio de 2024)
 
 El parche 9.14.1 P4 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -108,6 +119,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p2-18-april-2024]]
 == 9.14.1 P2 (18 de abril de 2024)
 
 El parche 9.14.1 P2 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -116,6 +128,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-p1-01-april-2024]]
 == 9.14.1 P1 (1 de abril de 2024)
 
 El parche 9.14.1 P1 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de cloud. BlueXP le solicitará que actualice sus sistemas existentes a esta versión de revisión.
@@ -124,24 +137,28 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-14-1-ga-05-march-2024]]
 == 9.14.1 GA (5 de marzo de 2024)
 
 El lanzamiento de disponibilidad general de Cloud Volumes ONTAP 9.14.1 ya está disponible en AWS, Azure y Google Cloud.
 
 
 
+[[9-14-1-rc1-06-december-2023]]
 == 9.14.1 RC1 (6 de diciembre de 2023)
 
 El candidato al lanzamiento 1 de Cloud Volumes ONTAP 9.14.1 ya está disponible en AWS, Azure y Google Cloud.
 
 
 
+[[upgrade-notes]]
 == Notas de actualización
 
 Lea estas notas para obtener más información acerca de cómo actualizar a esta versión.
 
 
 
+[[how-to-upgrade]]
 === Cómo actualizar
 
 Las actualizaciones de Cloud Volumes ONTAP deben completarse desde BlueXP. No debe actualizar Cloud Volumes ONTAP con System Manager o CLI. Hacerlo puede afectar a la estabilidad del sistema.
@@ -150,12 +167,14 @@ link:http://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-updating-ontap
 
 
 
+[[supported-upgrade-path]]
 === Ruta de actualización admitida
 
 Puede actualizar a Cloud Volumes ONTAP 9.14.1 desde versiones 9.13.1 y 9.14.0. BlueXP le solicitará que actualice los sistemas Cloud Volumes ONTAP aptos a esta versión.
 
 
 
+[[required-version-of-the-connector]]
 === Versión necesaria del conector
 
 El conector BlueXP debe ejecutar la versión 3.9.27 o posterior para implementar nuevos sistemas Cloud Volumes ONTAP 9.14.1 y actualizar los sistemas existentes a la versión 9.14.1.
@@ -165,6 +184,7 @@ TIP: Las actualizaciones automáticas del conector están habilitadas de forma p
 
 
 
+[[downtime]]
 === Tiempo de inactividad
 
 * La actualización de un único sistema de nodos desconecta el sistema hasta 25 minutos, durante los cuales se interrumpe la I/O.
@@ -173,6 +193,7 @@ TIP: Las actualizaciones automáticas del conector están habilitadas de forma p
 
 
 
+[[c4-m4-and-r4-instances-no-longer-supported]]
 === las instancias c4, m4 y r4 ya no son compatibles
 
 En AWS, los tipos de instancias c4, m4 y r4 EC2 ya no son compatibles con Cloud Volumes ONTAP. Si tiene un sistema existente que se ejecuta en un tipo de instancia c4, m4 o r4, debe cambiar a un tipo de instancia en la familia de instancias c5, m5 o r5. No puede actualizar a esta versión hasta que cambie el tipo de instancia.
