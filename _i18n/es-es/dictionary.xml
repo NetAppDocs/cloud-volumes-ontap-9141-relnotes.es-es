@@ -806,4 +806,9 @@ Parejas DE ALTA disponibilidad: 18 en un nodo ^1^</block>
   <block id="f028fcd0284047124594722c75555ce3" category="section-title">9.14.1 GA (5 de marzo de 2024)</block>
   <block id="0674c14b73a943e34d8e05afbc0eb71f" category="section-title">9.14.1 RC1 (6 de diciembre de 2023)</block>
   <block id="fb83bdf454bf964031306f46d967b051" category="paragraph">Los anchos de banda mostrados en la siguiente tabla coinciden con los límites documentados de AWS para cada tipo de instancia. Estos límites no coinciden completamente con lo que Cloud Volumes ONTAP puede proporcionar. Para el rendimiento esperado, consulta<block ref="f9e25e1e3616de01564541c204317f8f" category="inline-link-rx"></block>.</block>
+  <block id="729d43cc6f405fe428c5d6d4f1d4c972" category="section-title">9.14.1 P18HF1 (2 de noviembre de 2026)</block>
+  <block id="be2d95064c219a51c8b3208a552fa94c" category="paragraph">El parche 9.14.1 P18HF1 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de nube. Este parche es compatible con la corrección urgente de ONTAP para la versión 9.14.1.</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Para tus sistemas Cloud Volumes ONTAP, es posible que NetApp Console te pida actualizar a esta corrección urgente. Sin embargo, esta corrección urgente solo es compatible cuando la versión del agente de NetApp Console es la 4.12.0 o posterior. Si la versión del agente de NetApp Console es anterior a la 4.12.0, ignora el mensaje.</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Agente de Console 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
