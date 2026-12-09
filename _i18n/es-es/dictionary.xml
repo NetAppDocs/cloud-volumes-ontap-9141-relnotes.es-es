@@ -811,4 +811,6 @@ Parejas DE ALTA disponibilidad: 18 en un nodo ^1^</block>
   <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Para tus sistemas Cloud Volumes ONTAP, es posible que NetApp Console te pida actualizar a esta corrección urgente. Sin embargo, esta corrección urgente solo es compatible cuando la versión del agente de NetApp Console es la 4.12.0 o posterior. Si la versión del agente de NetApp Console es anterior a la 4.12.0, ignora el mensaje.</block>
   <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Agente de Console 4.12.0</block>
   <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
+  <block id="6401f689d427fa82e378a07ad47a6593" category="section-title">9.14.1 P18HF2 (7 de diciembre de 2026)</block>
+  <block id="05ac41b1c51982b58a479e8b23b94ccd" category="paragraph">El parche 9.14.1 P18HF2 ya está disponible para Cloud Volumes ONTAP para todos los proveedores de nube. Este parche es compatible con la corrección urgente de ONTAP para la versión 9.14.1.</block>
 </blocks>
